@@ -726,3 +726,74 @@ ul {
         text-align: center;
     }
 }
+
+/* =================================
+   WEBSITE BACKGROUND UPDATE ONLY
+================================= */
+
+body {
+    background: #eef2ff;
+}
+
+/* Navigation */
+.navbar {
+    background: #ffffff;
+}
+
+/* Home */
+.home-section {
+    background: linear-gradient(
+        135deg,
+        #dbeafe 0%,
+        #e9e7ff 55%,
+        #f5f3ff 100%
+    );
+}
+
+/* About */
+.about-section {
+    background: #ffffff;
+}
+
+/* Skills */
+.skills-section {
+    background: linear-gradient(
+        135deg,
+        #e0e7ff 0%,
+        #dbeafe 50%,
+        #ede9fe 100%
+    );
+}
+
+/* Projects */
+.projects-section {
+    background: #ffffff;
+}
+
+/* Certifications */
+.certifications-section {
+    background: linear-gradient(
+        120deg,
+        #f0f4ff 0%,
+        #e8eaff 100%
+    );
+}
+
+/* Resume */
+.resume-section {
+    background: #ffffff;
+}
+
+/* Contact */
+.contact-section {
+    background: linear-gradient(
+        135deg,
+        #e5edff 0%,
+        #ede9fe 100%
+    );
+}
+
+/* Footer */
+.footer {
+    background: #172554;
+}
