@@ -725,3 +725,180 @@ ul {
         text-align: center;
     }
 }
+/* =========================================
+   VISIBLE PORTFOLIO BACKGROUNDS
+========================================= */
+
+body {
+    background: #ffffff;
+}
+
+/* Home background */
+.home-section {
+    background: linear-gradient(135deg, #e0f2e9 0%, #f0fdf4 50%, #d1fae5 100%);
+}
+
+/* About background */
+.about-section {
+    background: #ffffff;
+}
+
+/* Skills background */
+.skills-section {
+    background: linear-gradient(135deg, #eaf5ee 0%, #dceee2 100%);
+}
+
+/* Projects background */
+.projects-section {
+    background: #ffffff;
+}
+
+/* Certifications background */
+.certifications-section {
+    background: linear-gradient(135deg, #edf4f0 0%, #e2eee7 100%);
+}
+
+/* Resume background */
+.resume-section {
+    background: #ffffff;
+}
+
+/* Contact background */
+.contact-section {
+    background: linear-gradient(135deg, #eaf5ee 0%, #dceee2 100%);
+}
+
+
+/* =========================================
+   SKILLS DESIGN
+========================================= */
+
+.skills-category-title {
+    font-size: 21px;
+    color: #14532d;
+    margin: 35px 0 22px;
+    padding-left: 14px;
+    border-left: 4px solid #16a34a;
+}
+
+.cloud-title {
+    margin-top: 55px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.skill-card {
+    background: #ffffff;
+    border: 1px solid #cbded0;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(20, 83, 45, 0.07);
+    transition: 0.3s ease;
+}
+
+.skill-card i {
+    display: block;
+    font-size: 38px;
+    color: #15803d;
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    color: #1e293b;
+    font-size: 17px;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    border-color: #16a34a;
+    box-shadow: 0 12px 25px rgba(20, 83, 45, 0.13);
+}
+
+/* Cloud skill cards */
+
+.cloud-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.cloud-skill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 105px;
+    padding: 18px 10px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #cbded0;
+    border-radius: 12px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(20, 83, 45, 0.05);
+}
+
+.cloud-skill-card i {
+    font-size: 25px;
+    color: #15803d;
+}
+
+.cloud-skill-card:hover {
+    transform: translateY(-5px);
+    background: #ffffff;
+    border-color: #16a34a;
+    box-shadow: 0 10px 20px rgba(20, 83, 45, 0.12);
+}
+
+
+/* =========================================
+   OTHER SECTION CARD BACKGROUNDS
+========================================= */
+
+.project-card,
+.certificate-card,
+.contact-card,
+.resume-content {
+    background: #ffffff;
+    border: 1px solid #d8e5dc;
+    box-shadow: 0 5px 18px rgba(20, 83, 45, 0.06);
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+    .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .cloud-skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cloud-skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-category-title {
+        font-size: 19px;
+    }
+}
