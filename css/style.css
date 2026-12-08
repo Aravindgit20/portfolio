@@ -1,6 +1,6 @@
-/* =====================================
-   GLOBAL STYLES
-===================================== */
+/* =========================================
+   GLOBAL
+========================================= */
 
 * {
     margin: 0;
@@ -10,12 +10,13 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 85px;
 }
 
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
     color: #334155;
-    background: #ffffff;
+    background: #fff;
     line-height: 1.7;
 }
 
@@ -61,17 +62,17 @@ ul {
 }
 
 
-/* =====================================
+/* =========================================
    NAVBAR
-===================================== */
+========================================= */
 
 .navbar {
     width: 100%;
-    background: #ffffff;
+    background: #fff;
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 12px rgba(0,0,0,.05);
 }
 
 .nav-container {
@@ -94,14 +95,14 @@ ul {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 27px;
+    gap: 25px;
 }
 
 .nav-links a {
     font-size: 14px;
     font-weight: 600;
     color: #475569;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .nav-links a:hover,
@@ -111,7 +112,7 @@ ul {
 
 .hamburger {
     display: none;
-    border: none;
+    border: 0;
     background: transparent;
     font-size: 24px;
     color: #1e293b;
@@ -119,9 +120,9 @@ ul {
 }
 
 
-/* =====================================
+/* =========================================
    BUTTONS
-===================================== */
+========================================= */
 
 .btn {
     display: inline-block;
@@ -129,12 +130,12 @@ ul {
     border-radius: 7px;
     font-size: 14px;
     font-weight: 600;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .btn-primary {
     background: #166534;
-    color: #ffffff;
+    color: #fff;
 }
 
 .btn-primary:hover {
@@ -149,13 +150,13 @@ ul {
 
 .btn-outline:hover {
     background: #166534;
-    color: #ffffff;
+    color: #fff;
 }
 
 
-/* =====================================
-   HOME SECTION
-===================================== */
+/* =========================================
+   HOME
+========================================= */
 
 .home-section {
     min-height: 620px;
@@ -221,7 +222,7 @@ ul {
 .social-links a {
     font-size: 24px;
     color: #166534;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .social-links a:hover {
@@ -242,21 +243,21 @@ ul {
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 15px 40px rgba(22,101,52,0.2);
+    box-shadow: 0 15px 40px rgba(22,101,52,.2);
 }
 
 .profile-circle i {
     font-size: 100px;
-    color: white;
+    color: #fff;
 }
 
 
-/* =====================================
-   ABOUT SECTION
-===================================== */
+/* =========================================
+   ABOUT
+========================================= */
 
 .about-section {
-    background: #ffffff;
+    background: #fff;
 }
 
 .about-content {
@@ -292,9 +293,9 @@ ul {
 }
 
 
-/* =====================================
-   SKILLS SECTION
-===================================== */
+/* =========================================
+   SKILLS
+========================================= */
 
 .skills-section {
     background: #f8fafc;
@@ -302,20 +303,20 @@ ul {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 24px;
     max-width: 950px;
     margin: auto;
 }
 
 .skill-card {
-    background: #ffffff;
+    background: #fff;
     border: 1px solid #e2e8f0;
     border-radius: 16px;
     padding: 35px 20px;
     text-align: center;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 12px rgba(15,23,42,0.04);
+    transition: .3s;
+    box-shadow: 0 4px 12px rgba(15,23,42,.04);
 }
 
 .skill-icon {
@@ -343,7 +344,7 @@ ul {
 .skill-card:hover {
     transform: translateY(-7px);
     border-color: #86b99a;
-    box-shadow: 0 12px 25px rgba(22,101,52,0.10);
+    box-shadow: 0 12px 25px rgba(22,101,52,.10);
 }
 
 .skill-card:hover .skill-icon {
@@ -351,12 +352,12 @@ ul {
 }
 
 
-/* =====================================
-   PROJECTS SECTION
-===================================== */
+/* =========================================
+   PROJECTS
+========================================= */
 
 .projects-section {
-    background: #ffffff;
+    background: #fff;
 }
 
 .projects-grid {
@@ -369,14 +370,14 @@ ul {
     padding: 30px;
     border: 1px solid #e2e8f0;
     border-radius: 14px;
-    background: #ffffff;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
-    transition: 0.3s;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(0,0,0,.04);
+    transition: .3s;
 }
 
 .project-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.08);
 }
 
 .project-icon {
@@ -419,9 +420,9 @@ ul {
 }
 
 
-/* =====================================
-   CERTIFICATIONS SECTION
-===================================== */
+/* =========================================
+   CERTIFICATIONS
+========================================= */
 
 .certifications-section {
     background: #f8fafc;
@@ -434,11 +435,11 @@ ul {
 }
 
 .certificate-card {
-    background: #ffffff;
+    background: #fff;
     padding: 27px;
     border: 1px solid #e2e8f0;
     border-radius: 13px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .certificate-card:hover {
@@ -464,12 +465,12 @@ ul {
 }
 
 
-/* =====================================
-   RESUME SECTION
-===================================== */
+/* =========================================
+   RESUME
+========================================= */
 
 .resume-section {
-    background: #ffffff;
+    background: #fff;
     scroll-margin-top: 90px;
 }
 
@@ -501,9 +502,9 @@ ul {
 }
 
 
-/* =====================================
-   CONTACT SECTION
-===================================== */
+/* =========================================
+   CONTACT
+========================================= */
 
 .contact-section {
     background: #f8fafc;
@@ -517,7 +518,7 @@ ul {
 
 .contact-card {
     padding: 30px 20px;
-    background: #ffffff;
+    background: #fff;
     border: 1px solid #e2e8f0;
     border-radius: 13px;
     text-align: center;
@@ -545,13 +546,13 @@ ul {
 }
 
 
-/* =====================================
+/* =========================================
    FOOTER
-===================================== */
+========================================= */
 
 .footer {
     background: #10251a;
-    color: #ffffff;
+    color: #fff;
     padding: 25px 0;
 }
 
@@ -575,16 +576,15 @@ ul {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #ffffff;
+    color: #fff;
 }
 
 
-/* =====================================
-   RESPONSIVE DESIGN
-===================================== */
+/* =========================================
+   RESPONSIVE
+========================================= */
 
 @media (max-width: 900px) {
-
     .nav-links {
         gap: 15px;
     }
@@ -602,9 +602,7 @@ ul {
     }
 }
 
-
 @media (max-width: 768px) {
-
     .hamburger {
         display: block;
     }
@@ -619,12 +617,12 @@ ul {
         top: 75px;
         left: 0;
         width: 100%;
-        background: #ffffff;
+        background: #fff;
         flex-direction: column;
         align-items: flex-start;
         gap: 0;
         padding: 10px 20px 20px;
-        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+        box-shadow: 0 8px 15px rgba(0,0,0,.08);
     }
 
     .nav-links.nav-open {
@@ -660,10 +658,7 @@ ul {
         justify-content: center;
     }
 
-    .projects-grid {
-        grid-template-columns: 1fr;
-    }
-
+    .projects-grid,
     .contact-grid {
         grid-template-columns: 1fr;
     }
@@ -674,9 +669,7 @@ ul {
     }
 }
 
-
 @media (max-width: 480px) {
-
     .section {
         padding: 65px 0;
     }
