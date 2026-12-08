@@ -941,3 +941,8 @@ body {
   border: 1px solid var(--primary);
   border-radius: 20px;
 }
+/* Resume section navigation */
+#resume {
+    scroll-margin-top: 100px;
+    position: relative;
+}
